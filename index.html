@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopTech - Your Gateway to the Future</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark background */
+            color: #E5E7EB; /* Light text */
+        }
+        .hero-section {
+            background: linear-gradient(rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 0.8)), url('https://placehold.co/1920x1080/1a202c/ffffff?text=Modern+Tech+Setup') no-repeat center center/cover;
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #374151;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 255, 255, 0.1);
+        }
+        .section-title {
+            border-bottom: 2px solid #0891B2;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #0891B2;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!--Header & Navigation -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 shadow-lg shadow-cyan-500/5">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-wider"><i class="fas fa-laptop-code text-cyan-400"></i> TopTech</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#products" class="nav-link text-gray-300 hover:text-cyan-400">Products</a>
+                <a href="#about" class="nav-link text-gray-300 hover:text-cyan-400">About Us</a>
+                <a href="#contact" class="nav-link text-gray-300 hover:text-cyan-400">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <i class="fas fa-bars fa-lg"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+             <a href="#products" class="block text-gray-300 hover:text-cyan-400">Products</a>
+             <a href="#about" class="block text-gray-300 hover:text-cyan-400">About Us</a>
+             <a href="#contact" class="block text-gray-300 hover:text-cyan-400">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section text-white text-center py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Innovation at Your Fingertips</h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-3xl mx-auto">Discover the latest in tech, from powerful laptops to cutting-edge accessories. All in one place.</p>
+                <a href="#products" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">Explore Devices</a>
+            </div>
+        </section>
+
+       <!-- Products Section -->
+<section id="products" class="py-20 bg-gray-900">
+  <div class="container mx-auto px-6">
+    <h2 class="section-title text-3xl font-bold text-center mb-12 text-white">Our Products</h2>
+
+    <!-- Product Categories -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Laptops -->
+      <div class="product-card bg-gray-800 rounded-lg overflow-hidden text-center p-6">
+        <img src="images/laptop.png" alt="Laptop" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2 text-white">Laptops</h3>
+        <p class="text-gray-400">High-performance laptops for work, gaming, and creativity.</p>
+      </div>
+
+      <!-- Phones -->
+      <div class="product-card bg-gray-800 rounded-lg overflow-hidden text-center p-6">
+        <img src="images/phone.png" alt="Phone" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2 text-white">Smartphones</h3>
+        <p class="text-gray-400">The latest smartphones with stunning displays and powerful cameras.</p>
+      </div>
+
+      <!-- Tablets -->
+      <div class="product-card bg-gray-800 rounded-lg overflow-hidden text-center p-6">
+        <img src="images/tablet.png" alt="Tablet" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2 text-white">Tablets</h3>
+        <p class="text-gray-400">Portable and versatile tablets for entertainment and productivity.</p>
+      </div>
+
+      <!-- Accessories -->
+      <div class="product-card bg-gray-800 rounded-lg overflow-hidden text-center p-6">
+        <img src="images/accessories.png" alt="Accessories" class="w-20 h-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2 text-white">Accessories</h3>
+        <p class="text-gray-400">Keyboards, mice, headphones, and more to complete your setup.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                     <div class="md:w-1/2">
+                        <img src="images/team.png" alt="Our Team" class="rounded-lg shadow-xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="section-title text-3xl font-bold mb-6 text-white">About TopTech</h2>
+                        <p class="text-gray-300 mb-4">
+                            Founded in 2025, TopTech was born from a passion for technology and a desire to make the latest devices accessible to everyone. We believe that the right technology can unlock incredible potential, and we're dedicated to providing our customers with top quality products and expert support.
+                        </p>
+                        <p class="text-gray-300">
+                            Our team consists of tech enthusiasts who carefully curate our product selection, ensuring that every item we sell meets our high standards for performance, quality, and value.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="section-title text-3xl font-bold mb-4 text-white">Get in Touch</h2>
+                <p class="text-gray-400 mb-8 max-w-2xl mx-auto">Have a question or need support? We're here to help. Reach out to us anytime.</p>
+                <a href="mailto:support@technova.com" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                    <i class="fas fa-envelope mr-2"></i> Contact Support
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <div class="mb-4">
+                <a href="#" class="mx-3 hover:text-cyan-400 transition-colors"><i class="fab fa-twitter fa-lg"></i></a>
+                <a href="#" class="mx-3 hover:text-cyan-400 transition-colors"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="#" class="mx-3 hover:text-cyan-400 transition-colors"><i class="fab fa-instagram fa-lg"></i></a>
+            </div>
+            <p>&copy; 2025 TopTech. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
